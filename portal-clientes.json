@@ -1,5 +1,103 @@
 [
   {
+    "dni": "27-35777285-6",
+    "codigo": "7878",
+    "nombre": "rocio ramirez",
+    "total": 420000,
+    "pagado": 0,
+    "pendiente": 420000,
+    "vencimiento": "30/8/2026",
+    "estado": "activo",
+    "cuotaLabel": "Cuota semanal",
+    "cuotaMonto": 105000,
+    "mora": 0,
+    "periodLabel": "4 cuotas semanales",
+    "installments": [
+      {
+        "id": "CUO_mt6dag7h_nr6w5",
+        "number": 1,
+        "dueDate": "2026-08-30",
+        "amount": 105000,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      },
+      {
+        "id": "CUO_mt6dag7h_6lzhl",
+        "number": 2,
+        "dueDate": "2026-09-06",
+        "amount": 105000,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      },
+      {
+        "id": "CUO_mt6dag7h_2z4wp",
+        "number": 3,
+        "dueDate": "2026-09-13",
+        "amount": 105000,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      },
+      {
+        "id": "CUO_mt6dag7h_zf1hp",
+        "number": 4,
+        "dueDate": "2026-09-20",
+        "amount": 105000,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      }
+    ]
+  },
+  {
+    "dni": "27-35617204-9",
+    "codigo": "2771",
+    "nombre": "noelia sanchez",
+    "total": 125000,
+    "pagado": 0,
+    "pendiente": 125000,
+    "vencimiento": "27/8/2026",
+    "estado": "activo",
+    "cuotaLabel": "Cuota semanal",
+    "cuotaMonto": 62500,
+    "mora": 0,
+    "periodLabel": "2 cuotas semanales",
+    "installments": [
+      {
+        "id": "CUO_mt2ck0l0_rhpex",
+        "number": 1,
+        "dueDate": "2026-08-27",
+        "amount": 62500,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      },
+      {
+        "id": "CUO_mt2ck0l0_h8v06",
+        "number": 2,
+        "dueDate": "2026-09-03",
+        "amount": 62500,
+        "paidAmount": 0,
+        "latePaidAmount": 0,
+        "lateCondonedAmount": 0,
+        "discountAmount": 0,
+        "status": "pendiente"
+      }
+    ]
+  },
+  {
     "dni": "23-45199028-4",
     "codigo": "8534",
     "nombre": "estrella ramirez",
@@ -52,44 +150,6 @@
     "periodLabel": "2 cuotas semanales",
     "installments": [
       {
-        "id": "CUO_msz65kfx_2vih4",
-        "number": 1,
-        "dueDate": "2026-08-25",
-        "amount": 125000,
-        "paidAmount": 0,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pendiente"
-      },
-      {
-        "id": "CUO_msz65kfx_l3ets",
-        "number": 2,
-        "dueDate": "2026-09-01",
-        "amount": 125000,
-        "paidAmount": 0,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pendiente"
-      }
-    ]
-  },
-  {
-    "dni": "27-35143220-4",
-    "codigo": "2878",
-    "nombre": "cintia alvarez",
-    "total": 250000,
-    "pagado": 0,
-    "pendiente": 250000,
-    "vencimiento": "25/8/2026",
-    "estado": "activo",
-    "cuotaLabel": "Cuota semanal",
-    "cuotaMonto": 125000,
-    "mora": 0,
-    "periodLabel": "2 cuotas semanales",
-    "installments": [
-      {
         "id": "CUO_msz64kln_exkph",
         "number": 1,
         "dueDate": "2026-08-25",
@@ -118,9 +178,9 @@
     "codigo": "3652",
     "nombre": "khaty baez",
     "total": 420000,
-    "pagado": 0,
-    "pendiente": 420000,
-    "vencimiento": "23/8/2026",
+    "pagado": 105000,
+    "pendiente": 315000,
+    "vencimiento": "30/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 105000,
@@ -132,11 +192,11 @@
         "number": 1,
         "dueDate": "2026-08-23",
         "amount": 105000,
-        "paidAmount": 0,
+        "paidAmount": 105000,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_msw1m6vc_7zk0l",
@@ -178,9 +238,9 @@
     "codigo": "2771",
     "nombre": "noelia sanchez",
     "total": 350000,
-    "pagado": 87500,
-    "pendiente": 262500,
-    "vencimiento": "23/8/2026",
+    "pagado": 175000,
+    "pendiente": 175000,
+    "vencimiento": "30/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 87500,
@@ -203,11 +263,11 @@
         "number": 2,
         "dueDate": "2026-08-23",
         "amount": 87500,
-        "paidAmount": 0,
+        "paidAmount": 87500,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_msm6qt7q_zekkh",
@@ -239,12 +299,12 @@
     "nombre": "sol díaz",
     "total": 1400000,
     "pagado": 0,
-    "pendiente": 1413000,
+    "pendiente": 1421000,
     "vencimiento": "10/8/2026",
     "estado": "moroso",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 350000,
-    "mora": 13000,
+    "mora": 21000,
     "periodLabel": "4 cuotas semanales",
     "installments": [
       {
@@ -522,9 +582,9 @@
     "codigo": "5095",
     "nombre": "celina garcía",
     "total": 320000,
-    "pagado": 80000,
-    "pendiente": 240000,
-    "vencimiento": "23/8/2026",
+    "pagado": 120000,
+    "pendiente": 200000,
+    "vencimiento": "30/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 40000,
@@ -558,11 +618,11 @@
         "number": 3,
         "dueDate": "2026-08-23",
         "amount": 40000,
-        "paidAmount": 0,
+        "paidAmount": 40000,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_mscemzil_uv29m",
@@ -626,9 +686,9 @@
     "codigo": "8128",
     "nombre": "agustin acosta",
     "total": 210000,
-    "pagado": 105000,
-    "pendiente": 105000,
-    "vencimiento": "22/8/2026",
+    "pagado": 157500,
+    "pendiente": 52500,
+    "vencimiento": "29/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 52500,
@@ -662,11 +722,11 @@
         "number": 3,
         "dueDate": "2026-08-22",
         "amount": 52500,
-        "paidAmount": 0,
+        "paidAmount": 52500,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_msawy89r_79ag6",
@@ -686,9 +746,9 @@
     "codigo": "9200",
     "nombre": "micaela andrade",
     "total": 280000,
-    "pagado": 140000,
-    "pendiente": 140000,
-    "vencimiento": "22/8/2026",
+    "pagado": 210000,
+    "pendiente": 70000,
+    "vencimiento": "29/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 70000,
@@ -722,11 +782,11 @@
         "number": 3,
         "dueDate": "2026-08-22",
         "amount": 70000,
-        "paidAmount": 0,
+        "paidAmount": 70000,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_msavur6r_q9r18",
@@ -747,12 +807,12 @@
     "nombre": "claudia romagnoli",
     "total": 140000,
     "pagado": 70000,
-    "pendiente": 70000,
+    "pendiente": 72000,
     "vencimiento": "22/8/2026",
-    "estado": "activo",
+    "estado": "moroso",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 35000,
-    "mora": 0,
+    "mora": 2000,
     "periodLabel": "4 cuotas semanales",
     "installments": [
       {
@@ -910,9 +970,9 @@
     "codigo": "8899",
     "nombre": "analia romagnoli",
     "total": 480000,
-    "pagado": 180000,
-    "pendiente": 300000,
-    "vencimiento": "20/8/2026",
+    "pagado": 240000,
+    "pendiente": 240000,
+    "vencimiento": "27/8/2026",
     "estado": "activo",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 60000,
@@ -957,11 +1017,11 @@
         "number": 4,
         "dueDate": "2026-08-20",
         "amount": 60000,
-        "paidAmount": 0,
+        "paidAmount": 60000,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
         "discountAmount": 0,
-        "status": "pendiente"
+        "status": "pagado"
       },
       {
         "id": "CUO_mrwy0fai_dop1f",
@@ -1015,12 +1075,12 @@
     "nombre": "brandon sequeira",
     "total": 700000,
     "pagado": 525000,
-    "pendiente": 175000,
+    "pendiente": 177000,
     "vencimiento": "22/8/2026",
-    "estado": "activo",
+    "estado": "moroso",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 175000,
-    "mora": 0,
+    "mora": 2000,
     "periodLabel": "4 cuotas semanales",
     "installments": [
       {
@@ -1179,12 +1239,12 @@
     "nombre": "rosaura cardozo",
     "total": 320000,
     "pagado": 200000,
-    "pendiente": 120000,
+    "pendiente": 121000,
     "vencimiento": "23/8/2026",
-    "estado": "activo",
+    "estado": "moroso",
     "cuotaLabel": "Cuota semanal",
     "cuotaMonto": 40000,
-    "mora": 0,
+    "mora": 1000,
     "periodLabel": "8 cuotas semanales",
     "installments": [
       {
@@ -1269,110 +1329,6 @@
         "number": 8,
         "dueDate": "2026-09-06",
         "amount": 40000,
-        "paidAmount": 0,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pendiente"
-      }
-    ]
-  },
-  {
-    "dni": "27-36555746-8",
-    "codigo": "2520",
-    "nombre": "noelia galeano",
-    "total": 240000,
-    "pagado": 180000,
-    "pendiente": 60000,
-    "vencimiento": "23/8/2026",
-    "estado": "activo",
-    "cuotaLabel": "Cuota semanal",
-    "cuotaMonto": 30000,
-    "mora": 0,
-    "periodLabel": "8 cuotas semanales",
-    "installments": [
-      {
-        "id": "CUO_mr5ar8tf_dccoy",
-        "number": 1,
-        "dueDate": "2026-07-12",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 1000,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_guibp",
-        "number": 2,
-        "dueDate": "2026-07-19",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 1000,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_y9yjv",
-        "number": 3,
-        "dueDate": "2026-07-26",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_thv50",
-        "number": 4,
-        "dueDate": "2026-08-02",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 1000,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_0lahc",
-        "number": 5,
-        "dueDate": "2026-08-09",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_b3v9f",
-        "number": 6,
-        "dueDate": "2026-08-16",
-        "amount": 30000,
-        "paidAmount": 30000,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 1000,
-        "discountAmount": 0,
-        "status": "pagado"
-      },
-      {
-        "id": "CUO_mr5ar8tf_99gy1",
-        "number": 7,
-        "dueDate": "2026-08-23",
-        "amount": 30000,
-        "paidAmount": 0,
-        "latePaidAmount": 0,
-        "lateCondonedAmount": 0,
-        "discountAmount": 0,
-        "status": "pendiente"
-      },
-      {
-        "id": "CUO_mr5ar8tf_acue9",
-        "number": 8,
-        "dueDate": "2026-08-30",
-        "amount": 30000,
         "paidAmount": 0,
         "latePaidAmount": 0,
         "lateCondonedAmount": 0,
