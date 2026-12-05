@@ -600,3 +600,21 @@ td { color: #eaf5f9; font-size: 0.9rem; }
   }
 }
 
+
+
+/* AJUSTE DE LEGIBILIDAD: conservar los bloques luminosos y dejar
+   todas sus etiquetas en blanco sólido, sin resplandor tipográfico. */
+.status-badge,
+.status-badge.ok,
+.status-badge.warn,
+.status-badge.bad,
+.status-badge.neutral,
+.installment-status,
+.installment-status.ok,
+.installment-status.warn,
+.installment-status.bad,
+.installment-status.neutral {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+}
