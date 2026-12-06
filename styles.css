@@ -601,379 +601,70 @@ td { color: #eaf5f9; font-size: 0.9rem; }
 }
 
 
-/* =====================================================
-   ADAPTACIÓN REAL PARA CELULARES
-   Mantiene el diseño original y evita tener que alejar
-   la página para ver el reporte completo.
-===================================================== */
 
-/* Impide que el contenido interno ensanche toda la página. */
-.access-panel,
-.account,
-.account-top,
-.summary-grid,
-.progress-card,
-.installments-card,
-.note-card,
-.table-wrap {
-  min-width: 0;
-  max-width: 100%;
-}
-
-@media (max-width: 620px) {
-  html,
-  body {
-    width: 100%;
-    max-width: 100%;
-    overflow-x: hidden;
-  }
-
-  .portal-shell {
-    width: calc(100% - 12px);
-    margin: 6px auto 18px;
-    gap: 10px;
-  }
-
-  .hero-panel,
-  .card {
-    width: 100%;
-    max-width: 100%;
-    border-radius: 18px;
-    padding: 16px;
-  }
-
-  .hero-panel {
-    min-height: auto;
-    padding: 18px;
-  }
-
-  .brand-row {
-    gap: 12px;
-  }
-
-  .brand-icon {
-    flex: 0 0 auto;
-    width: 54px;
-    height: 54px;
-    border-radius: 15px;
-  }
-
-  h1 {
-    font-size: clamp(1.55rem, 8vw, 1.95rem);
-  }
-
-  h2 {
-    font-size: clamp(1.42rem, 7vw, 1.78rem);
-  }
-
-  .brand-subtitle {
-    margin-bottom: 0;
-    font-size: 0.96rem;
-  }
-
-  .hero-copy {
-    margin: 34px 0;
-  }
-
-  .hero-copy h2 {
-    margin-top: 15px;
-  }
-
-  .hero-copy p {
-    margin-bottom: 0;
-    line-height: 1.58;
-  }
-
-  .traffic-card {
-    padding: 17px;
-  }
-
-  .form-grid {
-    grid-template-columns: 1fr;
-  }
-
-  .account {
-    width: 100%;
-    gap: 10px;
-  }
-
-  .account-top {
-    gap: 16px;
-  }
-
-  #backBtn {
-    width: 100%;
-    max-width: 100%;
-  }
-
-  .client-title-row,
-  .section-head {
-    width: 100%;
-    align-items: flex-start;
-    flex-direction: column;
-    gap: 12px;
-  }
-
-  .client-title-row > div:first-child,
-  .section-head > div:first-child {
-    min-width: 0;
-    width: 100%;
-  }
-
-  #clientName,
-  #clientMeta,
-  .installments-card .muted,
-  .note-card p,
-  #planLabel {
-    max-width: 100%;
-    overflow-wrap: anywhere;
-  }
-
-  .status-badge {
-    align-self: flex-start;
-    max-width: 100%;
-  }
-
-  .summary-grid {
-    grid-template-columns: 1fr;
-    gap: 10px;
-  }
-
-  .metric {
-    padding: 16px;
-  }
-
-  .metric strong {
-    font-size: 1.24rem;
-  }
-
-  .progress-card {
-    padding: 17px 16px;
-  }
-
-  .progress-head {
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .progress-head > div {
-    min-width: 0;
-  }
-
-  .installments-card {
-    /* Más ancho útil para que entren las seis columnas. */
-    padding: 16px 8px 14px;
-    overflow: hidden;
-  }
-
-  .installments-card > .section-head {
-    padding: 0 8px;
-  }
-
-  .updated {
-    line-height: 1.35;
-  }
-
-  .table-wrap {
-    width: 100%;
-    margin-top: 14px;
-    overflow-x: hidden;
-    -webkit-overflow-scrolling: touch;
-  }
-
-  .installments-card table {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    table-layout: fixed;
-    border-collapse: collapse;
-    font-variant-numeric: tabular-nums;
-  }
-
-  .installments-card th,
-  .installments-card td {
-    min-width: 0;
-    padding: 10px 3px;
-    overflow: hidden;
-    white-space: nowrap;
-    text-overflow: clip;
-    line-height: 1.15;
-  }
-
-  .installments-card th {
-    font-size: 0.50rem;
-    letter-spacing: 0;
-  }
-
-  .installments-card td {
-    font-size: 0.64rem;
-  }
-
-  /* Anchos pensados para una pantalla de 320 a 430 px. */
-  .installments-card th:nth-child(1),
-  .installments-card td:nth-child(1) { width: 10%; }
-
-  .installments-card th:nth-child(2),
-  .installments-card td:nth-child(2) { width: 21%; }
-
-  .installments-card th:nth-child(3),
-  .installments-card td:nth-child(3) { width: 17%; }
-
-  .installments-card th:nth-child(4),
-  .installments-card td:nth-child(4) { width: 14%; }
-
-  .installments-card th:nth-child(5),
-  .installments-card td:nth-child(5) { width: 17%; }
-
-  .installments-card th:nth-child(6),
-  .installments-card td:nth-child(6) { width: 21%; }
-
-  .installments-card tbody .installment-row td:first-child {
-    padding-left: 10px;
-  }
-
-  .installments-card tbody .installment-row td:first-child::before {
-    left: 1px;
-    top: 7px;
-    bottom: 7px;
-    width: 3px;
-  }
-
-  .installment-status {
-    width: 100%;
-    min-width: 0;
-    max-width: 100%;
-    padding: 5px 2px;
-    border-radius: 999px;
-    font-size: 0.54rem;
-    line-height: 1.04;
-    letter-spacing: 0;
-    white-space: normal;
-    text-align: center;
-    overflow-wrap: anywhere;
-  }
-
-  .note-card {
-    padding: 17px 16px;
-  }
-
-  .footer {
-    width: calc(100% - 20px);
-    margin-bottom: 20px;
-  }
-}
-
-@media (max-width: 350px) {
-  .portal-shell {
-    width: calc(100% - 8px);
-  }
-
-  .hero-panel,
-  .card {
-    padding: 14px;
-  }
-
-  .installments-card {
-    padding-left: 5px;
-    padding-right: 5px;
-  }
-
-  .installments-card th {
-    font-size: 0.54rem;
-  }
-
-  .installments-card td {
-    font-size: 0.59rem;
-  }
-
-  .installment-status {
-    font-size: 0.50rem;
-    padding-inline: 1px;
-  }
-
-  .installments-card th {
-    font-size: 0;
-  }
-
-  .installments-card th::after {
-    font-size: 0.50rem;
-  }
-
-  .installments-card th:nth-child(1)::after { content: "N°"; }
-  .installments-card th:nth-child(2)::after { content: "VENCE"; }
-  .installments-card th:nth-child(3)::after { content: "IMP."; }
-  .installments-card th:nth-child(4)::after { content: "PAGÓ"; }
-  .installments-card th:nth-child(5)::after { content: "SALDO"; }
-  .installments-card th:nth-child(6)::after { content: "ESTADO"; }
-}
-
-
-/* Ajuste visual: semáforos con texto blanco; el brillo queda en el bloque
-   de estado y en la barra lateral que identifica cada número de cuota. */
+/* AJUSTE DE LEGIBILIDAD: conservar los bloques luminosos y dejar
+   todas sus etiquetas en blanco sólido, sin resplandor tipográfico. */
 .status-badge,
-.installment-status {
-  color: #ffffff !important;
-  text-shadow: none !important;
-}
-
-.installments-card tbody .installment-row td {
-  background: transparent !important;
-}
-
-/* Las barras laterales mantienen el color del semáforo y su resplandor. */
-.installments-card tbody .installment-row.ok td:first-child::before,
-.installments-card tbody .installment-row.warn td:first-child::before,
-.installments-card tbody .installment-row.bad td:first-child::before,
-.installments-card tbody .installment-row.neutral td:first-child::before {
-  opacity: 1;
-}
-
-/* El color luminoso se concentra en el bloque, no en las letras. */
 .status-badge.ok,
-.installment-status.ok {
-  color: #ffffff !important;
-  text-shadow: none !important;
-}
 .status-badge.warn,
-.installment-status.warn {
-  color: #ffffff !important;
-  text-shadow: none !important;
-}
 .status-badge.bad,
-.installment-status.bad {
-  color: #ffffff !important;
-  text-shadow: none !important;
-}
 .status-badge.neutral,
-.installment-status.neutral {
-  color: #ffffff !important;
-  text-shadow: none !important;
-}
-
-
-/* AJUSTE FINAL: todos los bloques del semáforo conservan su luminosidad;
-   únicamente la tipografía queda blanca, sólida y sin resplandor. */
-.status-badge,
 .installment-status,
-.status-badge.ok,
-.status-badge.warn,
-.status-badge.bad,
-.status-badge.neutral,
 .installment-status.ok,
 .installment-status.warn,
 .installment-status.bad,
 .installment-status.neutral {
+  color: #ffffff !important;
+  -webkit-text-fill-color: #ffffff !important;
+  text-shadow: none !important;
+}
+
+
+/* Resumen de mora: importes y antigüedad visibles en ambos portales. */
+.late-summary {
+  border-color: rgba(255, 102, 122, 0.38);
+  background: linear-gradient(145deg, rgba(95, 20, 36, 0.34), rgba(7, 19, 29, 0.94));
+}
+.late-summary h3 { margin-bottom: 14px; }
+.late-summary-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.late-metric {
+  min-width: 0;
+  padding: 15px;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 15px;
+  background: rgba(4, 13, 21, 0.48);
+}
+.late-metric span, .late-metric small { display: block; color: var(--muted); }
+.late-metric strong { display: block; margin: 7px 0 4px; color: #fff; font-size: 1.2rem; overflow-wrap: anywhere; }
+.late-metric small { font-size: 0.75rem; line-height: 1.4; }
+.late-total { border-color: rgba(255, 102, 122, 0.42); }
+@media (max-width: 620px) {
+  .late-summary-grid { grid-template-columns: 1fr; }
+}
+
+/* Estados luminosos: brillo en el bloque, texto blanco legible. */
+.status-badge, .status-badge.ok, .status-badge.warn, .status-badge.bad,
+.status-badge.neutral, .installment-status, .installment-status.ok,
+.installment-status.warn, .installment-status.bad, .installment-status.neutral {
   color: #fff !important;
   -webkit-text-fill-color: #fff !important;
   text-shadow: none !important;
 }
 
-/* Evita que elementos internos hereden colores luminosos o sombras de texto. */
-.status-badge *,
-.installment-status * {
-  color: #fff !important;
-  -webkit-text-fill-color: #fff !important;
-  text-shadow: none !important;
-}
 
-/* No se alteran los fondos, bordes ni box-shadow: el brillo sigue en el bloque. */
+/* Desglose de mora incluido en el saldo de cada cuota */
+.installment-balance-detail {
+  display: block;
+  margin-top: 3px;
+  font-size: 0.72em;
+  line-height: 1.25;
+  opacity: 0.78;
+  white-space: nowrap;
+}
+.installment-balance-total {
+  font-weight: 700;
+}
